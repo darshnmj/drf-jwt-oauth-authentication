@@ -1,0 +1,46 @@
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+env/
+venv/
+.venv/
+
+# ==============================
+# Django
+# ==============================
+*.sqlite3
+staticfiles/
+media/
+
+# ==============================
+# Node.js and React (Vite)
+# ==============================
+node_modules/
+dist/
+.vite/
+
+# ==============================
+# Testing and coverage
+# ==============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==============================
+# Editors and operating system
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
